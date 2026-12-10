@@ -1,13 +1,13 @@
 {
-    "version": "0.59.0",
+    "version": "0.60.1",
     "description": "Open-source parametric 3D CAD application",
     "homepage": "https://github.com/tangency-labs/solidcraft",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.59.0/solidcraft-0.59.0-windows-x64-portable.zip",
-            "hash": "ce4d22bcb5f5bcfad839a9d270cf03d46cd956e1244ad2f8a417c033565afcd0",
-            "extract_dir": "solidcraft-0.59.0-windows-x64-portable"
+            "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.60.1/solidcraft-0.60.1-windows-x64-portable.zip",
+            "hash": "aae0ed541449887c7adebd0663d0ab50f60465b56aefd49f81f166047095e601",
+            "extract_dir": "solidcraft-0.60.1-windows-x64-portable"
         }
     },
     "shortcuts": [
