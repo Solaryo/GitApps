@@ -1,0 +1,28 @@
+{
+    "version": "0.13.1",
+    "description": "Pixel art, sprites and animation, in a standalone desktop editor.",
+    "homepage": "https://github.com/asad-albadi/PixelCraft",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/asad-albadi/PixelCraft/releases/download/v0.13.1/PixelCraft-v0.13.1-x86_64-Portable.exe",
+            "hash": "7ec5ca107d7d10ea33a44c4f3053724ec68bdf0e62a1d274e2bfdd1d1843424e"
+        }
+    },
+    "shortcuts": [
+        [
+            "PixelCraft-v0.13.1-x86_64-Portable.exe",
+            "PixelCraft"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/asad-albadi/PixelCraft"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/asad-albadi/PixelCraft/releases/download/v$version/PixelCraft-v$version-x86_64-Portable.exe"
+            }
+        }
+    }
+}
